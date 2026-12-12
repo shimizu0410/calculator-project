@@ -1,4 +1,4 @@
 # calculator-project
 電卓課題です
-aa
-ああ
+confing.ts追加
+追加確認
